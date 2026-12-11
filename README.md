@@ -1,32 +1,30 @@
-# Final_project
-Running the Project
+Clone the repository:
 
-1. Activate the Environment
+git clone <repository-url>
+cd <repository-directory>
+
+Create a virtual environment:
+
+python -m venv .venv
+
+Activate the virtual environment:
+
+Linux / macOS:
 
 source .venv/bin/activate
 
-2. Configure Environment Variables
+Windows:
 
-Make sure the existing .env file is present in the project directory.
+.venv\Scripts\activate
 
-3. Launch Jupyter Notebook
+Install dependencies:
+
+pip install -r requirements.txt
+
+Running the Project
+
+Start Jupyter Notebook:
 
 jupyter notebook
 
-4. Run the Experiment
-
-Open the project notebook and execute the cells in order.
-
-The notebook will:
-
-Load LibriSpeech train-clean-100.
-
-Separate training and evaluation speakers.
-
-Train models using 2, 5, and 10 speakers.
-
-Evaluate each model using WER and CER.
-
-Compare and visualize the results.
-
-Note: A CUDA-compatible GPU is recommended.
+Open the project notebook and execute the cells in order. It is recommended to utilize an nvidia GPU for efficiency.
